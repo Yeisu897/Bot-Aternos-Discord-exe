@@ -1,0 +1,14 @@
+{
+  "name": "puente-tiktok-roblox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lee tu live de TikTok y le pasa a Roblox Studio quién mandó regalo y con qué usuario de Roblox.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.5.0"
+  }
+}

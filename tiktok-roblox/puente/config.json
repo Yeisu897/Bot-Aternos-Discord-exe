@@ -1,0 +1,11 @@
+{
+  "usuarioTikTok": "",
+  "puerto": 3000,
+  "regalos": {
+    "Rose": { "entrada": "caminar" },
+    "Finger Heart": { "entrada": "deslizar" },
+    "Doughnut": { "entrada": "meteoro" },
+    "Perfume": { "entrada": "celebridad", "prioridad": true },
+    "*": { "entrada": "caminar" }
+  }
+}
